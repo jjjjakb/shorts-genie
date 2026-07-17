@@ -1,7 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "app/api/generate/route.ts": { "maxDuration": 600 },
-    "app/api/jobs/[jobId]/route.ts": { "maxDuration": 60 }
+    "app/api/generate/route.ts": {
+      "maxDuration": 300
+    },
+    "app/api/jobs/[jobId]/route.ts": {
+      "maxDuration": 60
+    }
   }
 }

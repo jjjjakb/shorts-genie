@@ -10,7 +10,7 @@ import type { GenerateRequest } from "@/lib/types";
 import { DEFAULT_CAPTION_STYLE } from "@/lib/types";
 
 export const runtime = "nodejs";
-export const maxDuration = 600;
+export const maxDuration = 300;
 
 export async function POST(req: NextRequest) {
   let body: GenerateRequest;
