@@ -125,11 +125,11 @@ export default function Home() {
           </p>
         </div>
         <a
-          href="https://github.com"
+          href="https://github.com/jjjjakb/shorts-genie"
           target="_blank"
           className="text-xs text-[var(--muted)] hover:text-white"
         >
-          v0.1
+          github · v0.1
         </a>
       </header>
 

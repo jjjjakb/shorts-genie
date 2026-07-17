@@ -2,6 +2,8 @@
 
 **Autonomous AI generator for vertical short-form videos** (YouTube Shorts / TikTok / Reels) — built on **Next.js 16 + Vercel AI SDK 7**, deployable to Vercel in one click.
 
+🔗 **Live demo:** https://shorts-genie.vercel.app · **Repo:** https://github.com/jjjjakb/shorts-genie
+
 Pick a niche → hit **Generate** → get a fully-produced vertical video with:
 
 | Stage | What happens | Tech |
